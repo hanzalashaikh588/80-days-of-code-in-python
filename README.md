@@ -68,8 +68,8 @@ A daily learning log documenting my journey through Python fundamentals, built-i
 | Day | Progress |
 |---:|---|
 | 67 | [class methods as alt constructors](./python%20day%2067.py) |
-| 68 | [View file](./python%20day%2068.py) |
-| 69 | [View file](./python%20day%2069.py) |
+| 68 | [dir, dict and help methods](./python%20day%2068.py) |
+| 69 | [super keyword in python](./python%20day%2069.py) |
 | 70 | [View file](./python%20day%2070.py) |
 | 71 | [View file](./python%20day%2071.py) |
 | 72 | [View file](./python%20day%2072.py) |
